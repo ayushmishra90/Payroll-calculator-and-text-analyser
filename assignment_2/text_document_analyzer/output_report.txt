@@ -1,0 +1,20 @@
+Text Document Analyzer Report
+==============================
+Total words (after filtering): 328
+Unique words: 221
+Average word length: 6.26
+Longest word: alphabetically
+Most frequent word: words (13)
+
+Top Words
+------------------------------
+words: 13
+that: 10
+they: 6
+analyzer: 5
+text: 5
+verified: 5
+word: 5
+can: 4
+rules: 4
+analysis: 3
